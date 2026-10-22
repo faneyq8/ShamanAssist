@@ -1,4 +1,4 @@
-# Shaman Assist 0.3.0 Beta 1
+# Shaman Assist 0.3.1 Beta 1
 
 Shaman Assist provides combat alerts, proc trackers, buff timers, cooldown timelines, and action-button glows for World of Warcraft Retail.
 
@@ -55,7 +55,7 @@ The addon includes 34 hero talent alert entries covering Stormbringer, Totemic, 
 - If Tempest, Ascendance, or Doom Winds does not appear during combat, add it to **Tracked Buffs** in Blizzard Cooldown Manager and run `/sha rescan` outside combat. The addon uses the known frame's buff state and duration identifier when direct aura data is unavailable.
 - Timelines do not start from a spell cast or a fixed assumed duration. They use the actual buff duration. A known active buff without readable duration shows `--`; a confirmed timeless buff shows `Active`.
 - Buff counters and bars update only while a temporary display is visible; the addon does not scan buffs or buttons every frame.
-- Retail interface `120100` is targeted. The files passed Lua 5.1 syntax checks and simulated logic tests. This beta still requires continued verification in the live game.
+- WoW Retail 12.1.5 and interface `120105` are targeted. The files passed Lua 5.1 syntax checks and simulated logic tests. This beta still requires continued verification in the live game.
 - Proc alerts follow Blizzard proc signals or readable player auras. They are not rotation recommendations and never activate abilities.
 - If stack data is restricted during combat, the addon reads the display API when possible and otherwise shows `?`. It never guesses a hidden stack count.
 - Crash Lightning tracks the confirmed absence of its buff, including its alternate buff variant. It does not require a target count or spell-ready check.

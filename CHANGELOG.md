@@ -1,3 +1,9 @@
+# 0.3.1 Beta 1
+
+- Updated the addon interface for World of Warcraft Retail 12.1.5 (`120105`).
+- Reviewed the official 12.1.5 Shaman changes; the update contains Enhancement and Restoration behavior fixes and does not require alert-ID or tracking logic changes in Shaman Assist.
+- Updated package and displayed addon version to `0.3.1-beta.1`.
+
 # 0.3.0
 
 - Reviewed all three Shaman hero trees and added 34 specialization-specific alert entries, including Stormbringer buffs, Totemic Whirling elements and Surging Totem, and Farseer Ancestors/Ancestral Swiftness/Mystic Knowledge. See HERO-TALENTS.md for coverage and passive effects.

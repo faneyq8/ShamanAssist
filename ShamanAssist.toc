@@ -1,8 +1,8 @@
-## Interface: 120100
+## Interface: 120105
 ## Title: Shaman Assist
 ## Notes: Automatic Enhancement, Elemental and Restoration proc and buff alerts
 ## Author: FaneyQ8
-## Version: 0.3.0-beta.1
+## Version: 0.3.1-beta.1
 ## IconTexture: Interface\AddOns\ShamanAssist\Media\ShamanAssistIcon.tga
 ## SavedVariables: ShamanAssistDB
 ## AddonCompartmentFunc: ShamanAssist_AddonCompartmentClick

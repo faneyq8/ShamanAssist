@@ -1,6 +1,6 @@
 local addonName, addon = ...
 ShamanAssist = addon
-addon.version = "0.3.0-beta.1"
+addon.version = "0.3.1-beta.1"
 addon.icon = "Interface\\AddOns\\ShamanAssist\\Media\\ShamanAssistIcon.tga"
 addon.order = { "maelstrom", "stormstrike", "hotHand", "tempest", "lightningShield", "mainHand", "offHand", "crashLightning", "tempestBuff", "ascendance", "doomWinds" }
 addon.info = {
